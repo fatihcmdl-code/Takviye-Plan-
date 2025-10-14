@@ -1,8 +1,5 @@
 # 🗓️ Fatih Çamdal - 1 Yıllık Maksimum Destek Plan
 
-> Bu plan **görsel zenginlik ve okunabilirlik** dikkate alınarak hazırlanmıştır.
-> A4 çıktısı için optimize edilmiştir.
-
 ---
 
 ## 1️⃣ Takviyeler
@@ -30,10 +27,10 @@
 |-----|------------|------------|-------|
 | Pazartesi | 1 kapsül | - | Kahvaltıda, öğünle al |
 | Salı | 1 kapsül | - | Kahvaltıda, öğünle al |
-| Çarşamba | 1 kapsül | 2 tablet | D vitamini ile birlikte kahvaltıda |
+| Çarşamba | 1 kapsül | 1 tablet | D vitamini ile birlikte kahvaltıda |
 | Perşembe | 1 kapsül | - | Kahvaltıda, öğünle al |
 | Cuma | 1 kapsül | - | Kahvaltıda, öğünle al |
-| Cumartesi | 1 kapsül | 2 tablet | D vitamini ile birlikte kahvaltıda |
+| Cumartesi | 1 kapsül | 1 tablet | D vitamini ile birlikte kahvaltıda |
 | Pazar | 1 kapsül | - | Kahvaltıda, öğünle al |
 
 > 📌 Bu tablo 1 yıl boyunca tekrarlanabilir, D vitamini kutusu bittiğinde tekrar test ve ayarlama yapılmalı.
